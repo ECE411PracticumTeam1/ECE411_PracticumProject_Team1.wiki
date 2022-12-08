@@ -1,7 +1,7 @@
 # Welcome to the ECE411-Project wiki!
 This is where some of our documentations is display for all to see
 
-## Project Design Specification
+## Our Project Design Specification
 
 [[https://github.com/ECE411PracticumTeam1/ECE411_PracticumProject_Team1/blob/main/Documents/ECE411_Team_1_PDS/ECE411_Team_1_PDS-1.png]]
 [[https://github.com/ECE411PracticumTeam1/ECE411_PracticumProject_Team1/blob/main/Documents/ECE411_Team_1_PDS/ECE411_Team_1_PDS-2.png]]
